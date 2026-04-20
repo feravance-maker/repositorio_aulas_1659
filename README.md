@@ -1,2 +1,2 @@
-# repositorio_aulas_1659
-Aulas de técnicas de programação | para turma de Analista de Dados Caixaverso ADA 1659
+# repositorio_aulas_1659_Projeto_Final_Tecnicas_de_Programação
+Projeto Final
